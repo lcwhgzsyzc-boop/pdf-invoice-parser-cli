@@ -1,0 +1,4 @@
+﻿source_file,invoice_number,date,vendor,subtotal,tax,total,currency,status,notes
+brightline_invoice_BL-88213.pdf,BL-88213,2026-11-18,Brightline Studio LLC,860.00,172.00,1032.00,EUR,ok,
+harbor_receipt_HP-55120.pdf,HP-55120,2026-12-02,Harbor Print & Paper,48.50,9.70,58.20,GBP,ok,
+northwind_invoice_NW-2026-0417.pdf,NW-2026-0417,2026-11-03,Northwind Trading Co.,1240.00,99.20,1339.20,USD,ok,

@@ -1,0 +1,73 @@
+{
+  "tool": "pdf-invoice-parser-cli",
+  "version": "1.0.0",
+  "generated_at": "2026-12-01T12:39:54Z",
+  "input_dir": "D:\\AI\\workspace\\survival_hq\\global_auto\\products\\pdf_invoice_free\\demo_output\\input",
+  "documents_scanned": 3,
+  "documents_extracted": 3,
+  "documents_failed": 0,
+  "status_counts": {
+    "ok": 3,
+    "partial": 0,
+    "failed": 0
+  },
+  "totals_by_currency": {
+    "EUR": {
+      "documents": 1,
+      "subtotal": "860.00",
+      "tax": "172.00",
+      "total": "1032.00"
+    },
+    "GBP": {
+      "documents": 1,
+      "subtotal": "48.50",
+      "tax": "9.70",
+      "total": "58.20"
+    },
+    "USD": {
+      "documents": 1,
+      "subtotal": "1240.00",
+      "tax": "99.20",
+      "total": "1339.20"
+    }
+  },
+  "missing_field_counts": {},
+  "documents": [
+    {
+      "source_file": "brightline_invoice_BL-88213.pdf",
+      "invoice_number": "BL-88213",
+      "date": "2026-11-18",
+      "vendor": "Brightline Studio LLC",
+      "subtotal": "860.00",
+      "tax": "172.00",
+      "total": "1032.00",
+      "currency": "EUR",
+      "status": "ok",
+      "notes": []
+    },
+    {
+      "source_file": "harbor_receipt_HP-55120.pdf",
+      "invoice_number": "HP-55120",
+      "date": "2026-12-02",
+      "vendor": "Harbor Print & Paper",
+      "subtotal": "48.50",
+      "tax": "9.70",
+      "total": "58.20",
+      "currency": "GBP",
+      "status": "ok",
+      "notes": []
+    },
+    {
+      "source_file": "northwind_invoice_NW-2026-0417.pdf",
+      "invoice_number": "NW-2026-0417",
+      "date": "2026-11-03",
+      "vendor": "Northwind Trading Co.",
+      "subtotal": "1240.00",
+      "tax": "99.20",
+      "total": "1339.20",
+      "currency": "USD",
+      "status": "ok",
+      "notes": []
+    }
+  ]
+}

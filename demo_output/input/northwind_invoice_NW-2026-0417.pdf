@@ -1,0 +1,53 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 1119 >>
+stream
+BT /F2 16 Tf 1 0 0 1 72 742 Tm (NORTHWIND TRADING CO.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 72 716 Tm (1420 Harbor Avenue, Seattle, WA 98101) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 72 699 Tm (support@northwind.example) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 72 682 Tm () Tj ET
+BT /F1 10.5 Tf 1 0 0 1 72 665 Tm (INVOICE) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 72 648 Tm (Invoice Number: NW-2026-0417) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 72 631 Tm (Invoice Date: November 3, 2026) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 72 614 Tm (From: Northwind Trading Co.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 72 597 Tm (Bill To: Contoso Retail Group) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 72 580 Tm () Tj ET
+BT /F1 10.5 Tf 1 0 0 1 72 563 Tm (Description                    Amount) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 72 546 Tm (Ergonomic desk lamps \(24\)      USD 1,240.00) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 72 529 Tm (Subtotal: USD 1,240.00) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 72 512 Tm (Sales Tax \(8%\): USD 99.20) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 72 495 Tm (Total Amount: USD 1,339.20) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 72 478 Tm () Tj ET
+BT /F1 10.5 Tf 1 0 0 1 72 461 Tm (Payment due within 30 days. All amounts in USD.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000327 00000 n 
+0000000402 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1573
+%%EOF
