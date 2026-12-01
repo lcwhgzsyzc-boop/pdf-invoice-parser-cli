@@ -6,7 +6,7 @@
 [![pypdf](https://img.shields.io/badge/dependency-pypdf-informational)](https://pypi.org/project/pypdf/)
 [![MIT License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Works offline](https://img.shields.io/badge/network-not%20required-lightgrey)](#privacy)
-[![Pro version](https://img.shields.io/badge/Pro-Expense%20Ledger%20%2412-ff90e8)](https://github.com/lcwhgzsyzc-boop/pdf-invoice-parser-cli/releases)
+[![Pro version](https://img.shields.io/badge/Pro-Expense%20Ledger%20%2412-ff90e8)](https://3275766967876.gumroad.com/l/fxeqo)
 
 `invoice_parser.py` scans a folder of PDF invoices and receipts, extracts the invoice number, date, vendor, subtotal, tax, total, and currency with regular expressions, and writes a normalized CSV plus a machine-readable JSON summary.
 
@@ -207,7 +207,7 @@ Always spot-check a few rows before importing into accounting software. The `not
 | Editable `rules.json` label aliases | — | ✅ |
 | Custom extracted fields (for example PO number) | — | ✅ |
 
-### → [Get PDF Invoice Parser Pro — $12](https://github.com/lcwhgzsyzc-boop/pdf-invoice-parser-cli/releases)
+### → [Get PDF Invoice Parser Pro — $12](https://3275766967876.gumroad.com/l/fxeqo)
 
 One purchase, no subscription. Includes the Pro CLI, the MIT core, `rules.json`, a demo dataset that exercises duplicates, and a commercial-use license.
 
